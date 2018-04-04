@@ -1,3 +1,5 @@
+This is remarkup from Phabricator.  As long as it sticks around a formatted version is available at https://canopyner.exana.io/w/pyqt_build_setup/.
+
 = 5.7 =
 
 This setup will allow for building of both the PyQt5-tools wheel (for the Designer plugin) and the EPyQ service tool installer.
